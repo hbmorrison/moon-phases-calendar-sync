@@ -1,0 +1,23 @@
+## MAC OS
+.DS_Store
+
+## TEXTMATE
+*.tmproj
+tmtags
+
+## EMACS
+*~
+\#*
+.\#*
+
+## VIM
+*.swp
+tags
+\.netrwhist
+
+# Ignore clasp config
+/.clasp.json
+
+# Ignore local settings and manifest
+/settings.js
+/appsscript.json
